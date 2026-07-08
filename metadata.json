@@ -1,0 +1,6 @@
+{
+  "name": "Grade Tracker",
+  "description": "A student grade tracker app to add subjects, view grades, and monitor results summaries with support for custom dark/light themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
